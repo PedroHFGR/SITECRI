@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Preso em Flagrante? | RCM Advogados</title>
+  <meta name="description" content="Atendimento emergencial 24h para prisão em flagrante em Goiânia e região. RCM Advogados.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--black:#030303;--deep:#080a0a;--panel:#111514;--line:#252d2a;--gold:#c3a36b;--gold2:#f0d798;--green:#23c31f;--green2:#16a514;--red:#b82323;--text:#fff;--muted:#c9c9c9;--soft:#8e938f}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--black);color:var(--text);font-family:Inter,Arial,sans-serif;line-height:1.55}
+    a{text-decoration:none;color:inherit}
+    .alert{background:linear-gradient(90deg,#7f1616,var(--red),#7f1616);color:#fff;text-align:center;padding:10px 16px;font-size:.78rem;font-weight:900;letter-spacing:.12em;text-transform:uppercase}
+    .wrap{width:min(1040px,calc(100% - 36px));margin:0 auto}
+    header{padding:28px 0 16px;background:#050606;border-bottom:1px solid rgba(195,163,107,.2)}
+    .top{display:flex;align-items:center;justify-content:space-between;gap:22px}
+    .logo{display:inline-grid;justify-items:center}
+    .logo strong{font-family:"Playfair Display",Georgia,serif;color:#fff;font-size:clamp(2rem,4vw,3rem);letter-spacing:.06em;line-height:.82}
+    .logo span{display:grid;grid-template-columns:34px auto 34px;align-items:center;gap:9px;color:var(--gold2);font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:700;letter-spacing:.28em;padding-left:.28em}
+    .logo span:before,.logo span:after{content:"";height:1px;background:rgba(240,215,152,.62)}
+    .phone{font-weight:900;text-align:right}
+    .phone small{display:block;color:#fff;letter-spacing:.12em;text-transform:uppercase}
+    .phone a{color:var(--green);font-size:1.15rem}
+    .main-link{display:inline-flex;margin-top:8px;color:var(--gold2);font-size:.76rem;font-weight:900;letter-spacing:.12em;text-transform:uppercase}
+    .hero{position:relative;overflow:hidden;background:linear-gradient(90deg,#000 0%,rgba(0,0,0,.94) 52%,rgba(0,0,0,.45)),url("https://images.pexels.com/photos/10466266/pexels-photo-10466266.jpeg?auto=compress&cs=tinysrgb&w=1600") center right/cover}
+    .hero .wrap{padding:74px 0 70px}
+    .tag{display:inline-flex;border:1px solid rgba(184,35,35,.65);color:#ffb3b3;background:rgba(184,35,35,.12);padding:8px 13px;font-size:.72rem;font-weight:900;letter-spacing:.18em;text-transform:uppercase;margin-bottom:22px}
+    h1{max-width:720px;margin:0;color:#fff;font-size:clamp(2.7rem,7vw,5.8rem);line-height:.98;font-weight:900}
+    h1 em{font-family:"Playfair Display",Georgia,serif;color:var(--gold2);font-style:italic}
+    .lead{max-width:650px;color:#e9e9e9;font-size:1.1rem;margin:26px 0}
+    .whats{display:inline-flex;align-items:center;justify-content:center;min-height:62px;min-width:min(100%,430px);border-radius:5px;background:var(--green);color:#fff;font-size:1.12rem;font-weight:900;padding:16px 24px;box-shadow:0 16px 36px rgba(35,195,31,.24)}
+    .whats:hover{background:var(--green2)}
+    .whats:before{content:"◉";font-size:.9rem;margin-right:12px}
+    .deadline{border-left:4px solid var(--red);background:rgba(17,21,20,.92);padding:18px 20px;margin-top:28px;max-width:720px;color:var(--muted)}
+    .deadline strong{color:#ffb3b3}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;padding:64px 0}
+    .card{background:var(--panel);border:1px solid var(--line);padding:28px}
+    .card h2{color:var(--gold2);font-size:1.45rem;line-height:1.12;margin:0 0 18px;text-transform:uppercase}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:18px}
+    .step{background:#050606;text-align:center;padding:20px 14px}
+    .step b{display:block;color:var(--gold2);font-family:"Playfair Display",Georgia,serif;font-size:2rem;line-height:1}
+    .step span{display:block;color:#fff;font-weight:900;margin-top:7px}
+    .step p{color:var(--muted);font-size:.88rem;margin:6px 0 0}
+    ul{list-style:none;margin:0;padding:0;color:var(--muted)}
+    li{display:grid;grid-template-columns:18px 1fr;gap:8px;padding:7px 0}
+    li:before{content:"⊙";color:var(--gold2)}
+    form{display:grid;gap:13px}
+    input,textarea{width:100%;background:#070908;border:1px solid var(--line);border-radius:4px;color:#fff;min-height:50px;padding:13px 14px;outline:none}
+    textarea{min-height:104px;resize:vertical}
+    input:focus,textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(195,163,107,.15)}
+    button{border:0;cursor:pointer}
+    .success{display:none;color:var(--gold2);border:1px solid rgba(240,215,152,.32);background:rgba(195,163,107,.08);padding:14px;font-weight:800}
+    .trust{font-size:.8rem;color:var(--soft);text-align:center}
+    footer{border-top:1px solid var(--line);background:#010101;color:var(--soft);padding:26px 0}
+    footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+    footer strong{color:var(--gold2)}
+    @media(max-width:760px){.top,.grid{grid-template-columns:1fr;display:grid}.phone{text-align:left}.hero .wrap{padding:50px 0}.steps{grid-template-columns:1fr}.whats{width:100%;min-width:0}h1{font-size:2.7rem}}
+  </style>
+</head>
+<body>
+  <div class="alert">Preso em flagrante? Você tem direito a um advogado agora.</div>
+  <header>
+    <div class="wrap top">
+      <a class="logo" href="index.html"><strong>RCM</strong><span>Advogados</span></a>
+      <div class="phone"><small>Atendimento emergencial 24h</small><a href="https://wa.me/5562981243158">(62) 98124-3158</a><br><a class="main-link" href="index.html">Site principal</a></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <span class="tag">Situação de urgência</span>
+        <h1>Preso em flagrante?<br><em>Cada hora conta.</em></h1>
+        <p class="lead">Você ou alguém da sua família foi preso? A defesa precisa agir imediatamente para proteger direitos desde a delegacia até a audiência de custódia.</p>
+        <a class="whats" href="https://wa.me/5562981243158?text=Olá,%20preciso%20de%20atendimento%20urgente%20para%20prisão%20em%20flagrante." target="_blank" rel="noreferrer">Falar com advogado agora</a>
+        <div class="deadline"><strong>Atenção:</strong> a audiência de custódia deve ocorrer em até 24 horas após a prisão. Uma defesa presente nesse momento pode definir se o acusado aguardará o processo preso ou em liberdade.</div>
+      </div>
+    </section>
+
+    <section class="wrap grid">
+      <div class="card">
+        <h2>Como a RCM atua imediatamente</h2>
+        <div class="steps">
+          <div class="step"><b>01</b><span>Contato</span><p>WhatsApp direto com a equipe.</p></div>
+          <div class="step"><b>02</b><span>Análise</span><p>Leitura urgente da situação.</p></div>
+          <div class="step"><b>03</b><span>Defesa</span><p>Atuação na delegacia e audiência.</p></div>
+        </div>
+      </div>
+      <div class="card">
+        <h2>Medidas possíveis</h2>
+        <ul>
+          <li>Acompanhamento em delegacia</li>
+          <li>Audiência de custódia</li>
+          <li>Pedido de liberdade provisória</li>
+          <li>Relaxamento de prisão ilegal</li>
+          <li>Medidas cautelares alternativas</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Atendimento sigiloso</h2>
+        <p style="color:var(--muted);margin:0">Na defesa da liberdade, não existe espaço para improviso. Atuamos com estratégia, técnica e firmeza em todas as fases do processo criminal.</p>
+      </div>
+      <div class="card">
+        <h2>Envie seu caso</h2>
+        <form id="lead-form">
+          <input name="nome" placeholder="Nome completo" required>
+          <input name="telefone" placeholder="WhatsApp" required>
+          <input name="local" placeholder="Delegacia, presídio ou cidade">
+          <textarea name="mensagem" placeholder="Descreva brevemente o ocorrido"></textarea>
+          <button class="whats" type="submit">Quero atendimento urgente</button>
+          <div class="trust">Informações 100% sigilosas. Nenhum dado é compartilhado.</div>
+          <div class="success" id="success">Recebemos seu contato. A equipe retornará pelo WhatsApp informado.</div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap"><div><strong>RCM Advogados</strong><br>ROCHA, CARVALHO & MORAIS</div><div><a href="index.html">Voltar ao site principal</a> · Plantão: (62) 98124-3158</div></div></footer>
+  <script>document.getElementById("lead-form").addEventListener("submit",e=>{e.preventDefault();document.getElementById("success").style.display="block";e.currentTarget.reset();});</script>
+</body>
+</html>

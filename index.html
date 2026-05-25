@@ -1,0 +1,1579 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RCM Advogados | Atendimento Jurídico 24h em Goiânia</title>
+  <meta name="description" content="ROCHA, CARVALHO & MORAIS. Atendimento jurídico estratégico 24h em Goiânia e atuação nacional em Direito Criminal, Securitário, Consumidor e Leilões.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --black: #030303;
+      --deep: #080a0a;
+      --panel: #111514;
+      --panel-2: #171d1b;
+      --line: #252d2a;
+      --gold: #c3a36b;
+      --gold-2: #f0d798;
+      --green: #23c31f;
+      --green-dark: #16a514;
+      --text: #ffffff;
+      --muted: #c9c9c9;
+      --soft: #8e938f;
+      --shadow: 0 24px 70px rgba(0, 0, 0, .45);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--black);
+      color: var(--text);
+      font-family: Inter, Arial, sans-serif;
+      line-height: 1.55;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    button,
+    input,
+    select,
+    textarea {
+      font: inherit;
+    }
+
+    .topbar {
+      position: fixed;
+      inset: 0 0 auto;
+      z-index: 30;
+      padding: 18px 0;
+      background: rgba(0, 0, 0, .76);
+      border-bottom: 1px solid rgba(195, 163, 107, .18);
+      backdrop-filter: blur(14px);
+    }
+
+    .topbar-inner,
+    .wrap {
+      width: min(1120px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .top-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-left: auto;
+    }
+
+    .nav-links a {
+      color: #f5f5f5;
+      font-size: .76rem;
+      font-weight: 900;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      transition: color .18s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible,
+    .nav-links a.active {
+      color: var(--gold-2);
+      outline: none;
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 44px;
+      height: 44px;
+      border: 1px solid rgba(240, 215, 152, .35);
+      border-radius: 4px;
+      background: #050606;
+      color: var(--gold-2);
+      cursor: pointer;
+    }
+
+    .menu-toggle span {
+      display: block;
+      width: 20px;
+      height: 2px;
+      margin: 4px auto;
+      background: currentColor;
+    }
+
+    .logo {
+      display: inline-grid;
+      align-items: center;
+      gap: 0;
+      justify-items: center;
+      min-width: max-content;
+    }
+
+    .logo-mark {
+      display: none;
+    }
+
+    .logo-text {
+      display: grid;
+      justify-items: center;
+    }
+
+    .logo-text strong {
+      display: block;
+      color: #fff;
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(2.2rem, 3.3vw, 3.2rem);
+      font-weight: 800;
+      letter-spacing: .06em;
+      line-height: .82;
+      text-shadow: 0 2px 18px rgba(0, 0, 0, .22);
+    }
+
+    .logo-text span {
+      display: grid;
+      grid-template-columns: 36px auto 36px;
+      align-items: center;
+      gap: 9px;
+      color: var(--gold-2);
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(.82rem, 1.2vw, 1rem);
+      font-style: italic;
+      font-weight: 700;
+      letter-spacing: .28em;
+      line-height: 1;
+      margin-top: 4px;
+      padding-left: .28em;
+      text-transform: none;
+    }
+
+    .logo-text span::before,
+    .logo-text span::after {
+      content: "";
+      display: block;
+      height: 1px;
+      background: rgba(240, 215, 152, .62);
+    }
+
+    .phone-block {
+      display: grid;
+      gap: 7px;
+      font-weight: 800;
+      text-align: left;
+    }
+
+    .phone-block span {
+      color: #fff;
+      font-size: 1.03rem;
+      letter-spacing: .02em;
+      text-transform: uppercase;
+    }
+
+    .phone-block a {
+      color: var(--green);
+      font-size: 1.16rem;
+    }
+
+    .hero {
+      position: relative;
+      min-height: 720px;
+      overflow: hidden;
+      display: grid;
+      align-items: center;
+      background:
+        linear-gradient(90deg, #000 0%, rgba(0, 0, 0, .96) 33%, rgba(0, 0, 0, .72) 56%, rgba(0, 0, 0, .25) 100%),
+        url("https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=1800&q=82") center right / cover;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0;
+      height: 120px;
+      background: linear-gradient(to top, var(--black), transparent);
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      width: min(1120px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 190px 0 90px;
+    }
+
+    .kicker {
+      color: #fff;
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(1.35rem, 2.8vw, 1.9rem);
+      margin: 0 0 12px;
+    }
+
+    h1 {
+      max-width: 780px;
+      font-size: clamp(2.9rem, 6.2vw, 5.7rem);
+      line-height: .98;
+      letter-spacing: 0;
+      margin: 0;
+      font-weight: 900;
+    }
+
+    .hero-sub {
+      max-width: 650px;
+      color: #e5e5e5;
+      font-size: clamp(1rem, 1.8vw, 1.25rem);
+      margin: 28px 0 22px;
+    }
+
+    .hero-note {
+      color: var(--gold-2);
+      font-size: .86rem;
+      font-weight: 800;
+      letter-spacing: .16em;
+      margin-bottom: 22px;
+      text-transform: uppercase;
+    }
+
+    .whatsapp-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 64px;
+      min-width: min(100%, 430px);
+      border-radius: 5px;
+      background: var(--green);
+      color: #fff;
+      box-shadow: 0 16px 36px rgba(35, 195, 31, .24);
+      font-size: clamp(1rem, 2vw, 1.35rem);
+      font-weight: 900;
+      padding: 16px 26px;
+      transition: background .18s ease, transform .18s ease;
+    }
+
+    .whatsapp-btn:hover,
+    .whatsapp-btn:focus-visible {
+      background: var(--green-dark);
+      transform: translateY(-2px);
+      outline: none;
+    }
+
+    .whatsapp-btn::before {
+      content: "◉";
+      color: #fff;
+      font-size: 1rem;
+      margin-right: 12px;
+    }
+
+    .proof {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 18px 28px;
+      margin-top: 20px;
+      color: var(--muted);
+      font-size: .85rem;
+    }
+
+    .google {
+      font-size: 1.45rem;
+      font-weight: 800;
+      letter-spacing: 0;
+    }
+
+    .google span:nth-child(1) { color: #4285f4; }
+    .google span:nth-child(2) { color: #db4437; }
+    .google span:nth-child(3) { color: #f4b400; }
+    .google span:nth-child(4) { color: #4285f4; }
+    .google span:nth-child(5) { color: #0f9d58; }
+    .google span:nth-child(6) { color: #db4437; }
+
+    .stars {
+      color: var(--gold-2);
+      letter-spacing: .08em;
+      font-size: .95rem;
+      margin-top: -4px;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1px;
+      background: var(--line);
+      border-block: 1px solid var(--line);
+    }
+
+    .stat {
+      background: #050606;
+      min-height: 150px;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 26px 18px;
+    }
+
+    .stat strong {
+      display: block;
+      color: var(--gold-2);
+      font-size: clamp(2.4rem, 5vw, 4.1rem);
+      line-height: .9;
+      font-weight: 900;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity .55s ease, transform .55s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .stat span {
+      display: block;
+      color: #fff;
+      font-size: .82rem;
+      font-weight: 800;
+      letter-spacing: .14em;
+      margin-top: 13px;
+      text-transform: uppercase;
+    }
+
+    .section {
+      padding: 82px 0;
+    }
+
+    .section-title {
+      color: var(--gold-2);
+      font-size: clamp(2rem, 4vw, 3.8rem);
+      line-height: 1.05;
+      margin: 0 0 18px;
+      font-weight: 900;
+      text-transform: uppercase;
+    }
+
+    .section-lede {
+      color: var(--muted);
+      max-width: 860px;
+      font-size: 1.05rem;
+      margin: 0 0 36px;
+    }
+
+    .intro {
+      background: #050606;
+    }
+
+    .intro-grid {
+      display: grid;
+      grid-template-columns: .75fr 1.25fr;
+      align-items: center;
+      gap: 46px;
+    }
+
+    .intro-badge {
+      border: 1px solid rgba(240, 215, 152, .25);
+      background: var(--panel);
+      padding: 28px;
+      box-shadow: var(--shadow);
+    }
+
+    .intro-badge strong {
+      display: block;
+      color: var(--gold-2);
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(1.9rem, 4vw, 3.4rem);
+      line-height: 1;
+    }
+
+    .intro-badge span {
+      display: block;
+      color: #fff;
+      font-size: .86rem;
+      font-weight: 800;
+      letter-spacing: .16em;
+      margin-top: 15px;
+      text-transform: uppercase;
+    }
+
+    .intro-text h2 {
+      color: #fff;
+      font-size: clamp(1.8rem, 3vw, 2.7rem);
+      line-height: 1.12;
+      margin: 0 0 18px;
+      text-transform: uppercase;
+    }
+
+    .intro-text p {
+      color: var(--muted);
+      margin: 0 0 18px;
+      font-size: 1.03rem;
+    }
+
+    .services {
+      background: #f6f6f4;
+      color: #06100d;
+    }
+
+    .services .section-title {
+      color: #050505;
+      text-align: center;
+    }
+
+    .services .section-lede {
+      color: #34423d;
+      margin-inline: auto;
+      text-align: center;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 50px 46px;
+      align-items: start;
+    }
+
+    .service-card {
+      min-height: 430px;
+      border: 3px solid transparent;
+      border-radius: 12px;
+      background: #fff;
+      padding: 16px 16px 20px;
+      color: #0b1713;
+      cursor: pointer;
+      transform: translateY(0);
+      transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease;
+    }
+
+    .service-card:nth-of-type(5) {
+      grid-column: 2;
+    }
+
+    .service-card:nth-of-type(6) {
+      grid-column: 3;
+    }
+
+    .service-card:hover,
+    .service-card:focus-within,
+    .service-card.active {
+      border-color: #0c0c0c;
+      box-shadow: 0 7px 18px rgba(0, 0, 0, .35);
+      transform: translateY(-6px);
+    }
+
+    .service-card img {
+      width: 100%;
+      aspect-ratio: 1.5 / 1;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+
+    .service-card h3 {
+      color: #020202;
+      font-size: 1.35rem;
+      line-height: 1.08;
+      margin: 0 0 18px;
+      text-align: center;
+      text-transform: uppercase;
+    }
+
+    .service-card ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      color: #233833;
+      font-size: .88rem;
+    }
+
+    .service-card li {
+      display: grid;
+      grid-template-columns: 17px 1fr;
+      gap: 7px;
+      padding: 3px 0;
+    }
+
+    .service-card li::before {
+      content: "⊙";
+      color: #050505;
+      font-size: .9rem;
+      line-height: 1.4;
+    }
+
+    .service-detail {
+      display: none;
+      grid-column: 1 / -1;
+      border: 2px solid #050505;
+      border-radius: 10px;
+      background: #fff;
+      color: #0b1713;
+      padding: 24px;
+      box-shadow: 0 8px 18px rgba(0, 0, 0, .18);
+    }
+
+    .service-detail.visible {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 18px;
+      align-items: center;
+    }
+
+    .service-detail h3 {
+      color: #050505;
+      font-size: 1.5rem;
+      margin: 0 0 8px;
+      text-transform: uppercase;
+    }
+
+    .service-detail p {
+      color: #34423d;
+      margin: 0;
+    }
+
+    .service-detail a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      border-radius: 5px;
+      background: var(--green);
+      color: #fff;
+      font-weight: 900;
+      padding: 12px 18px;
+      white-space: nowrap;
+    }
+
+    .cta-band {
+      background: linear-gradient(90deg, #0a0d0c, #111a14);
+      border-block: 1px solid var(--line);
+      padding: 44px 0;
+      text-align: center;
+    }
+
+    .cta-band h2 {
+      font-size: clamp(1.7rem, 4vw, 3.1rem);
+      line-height: 1.1;
+      margin: 0 0 22px;
+      text-transform: uppercase;
+    }
+
+    .profile {
+      background: #050606;
+    }
+
+    .profile-grid {
+      display: grid;
+      grid-template-columns: .85fr 1.15fr;
+      gap: 50px;
+      align-items: center;
+    }
+
+    .profile-photo {
+      min-height: 560px;
+      background:
+        linear-gradient(to top, rgba(0, 0, 0, .72), transparent 45%),
+        url("https://images.unsplash.com/photo-1556157382-97eda2d62296?auto=format&fit=crop&w=1000&q=82") center / cover;
+      border: 1px solid rgba(240, 215, 152, .25);
+      box-shadow: var(--shadow);
+      position: relative;
+    }
+
+    .profile-photo::after {
+      content: "RCM";
+      position: absolute;
+      left: 24px;
+      bottom: 20px;
+      color: var(--gold-2);
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 4rem;
+      font-weight: 800;
+      opacity: .78;
+    }
+
+    .profile-copy h2 {
+      color: #fff;
+      font-size: clamp(2rem, 4vw, 3.3rem);
+      line-height: 1.08;
+      margin: 0;
+    }
+
+    .profile-copy .subhead {
+      color: var(--gold-2);
+      display: block;
+      font-size: 1.15rem;
+      font-weight: 800;
+      margin: 12px 0 24px;
+    }
+
+    .profile-copy p {
+      color: var(--muted);
+      font-size: 1.03rem;
+      margin: 0 0 18px;
+    }
+
+    .team-list {
+      display: grid;
+      gap: 12px;
+      margin: 28px 0;
+    }
+
+    .team-person {
+      border-left: 4px solid var(--gold);
+      background: var(--panel);
+      padding: 15px 18px;
+    }
+
+    .team-person strong {
+      display: block;
+      color: #fff;
+      font-size: 1rem;
+    }
+
+    .team-person span {
+      color: var(--gold-2);
+      font-size: .86rem;
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .benefits {
+      background: var(--deep);
+      border-block: 1px solid var(--line);
+    }
+
+    .lp-links {
+      background: #050606;
+      border-top: 1px solid var(--line);
+    }
+
+    .lp-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .lp-card {
+      border: 1px solid var(--line);
+      background: linear-gradient(180deg, var(--panel), #0b0d0c);
+      color: #fff;
+      padding: 26px;
+      transition: border-color .18s ease, transform .18s ease;
+    }
+
+    .lp-card:hover,
+    .lp-card:focus-visible {
+      border-color: var(--gold);
+      transform: translateY(-3px);
+      outline: none;
+    }
+
+    .lp-card small {
+      color: var(--gold-2);
+      display: block;
+      font-size: .72rem;
+      font-weight: 900;
+      letter-spacing: .16em;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+    }
+
+    .lp-card h3 {
+      font-size: 1.45rem;
+      line-height: 1.12;
+      margin: 0 0 12px;
+      text-transform: uppercase;
+    }
+
+    .lp-card p {
+      color: var(--muted);
+      margin: 0 0 18px;
+    }
+
+    .lp-card span {
+      color: var(--green);
+      font-size: .84rem;
+      font-weight: 900;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .testimonials {
+      background: #050606;
+      border-top: 1px solid var(--line);
+    }
+
+    .testimonial-shell {
+      display: grid;
+      grid-template-columns: .75fr 1.25fr;
+      gap: 34px;
+      align-items: center;
+    }
+
+    .testimonial-card {
+      border: 1px solid var(--line);
+      background: var(--panel);
+      min-height: 260px;
+      padding: 30px;
+      box-shadow: var(--shadow);
+    }
+
+    .testimonial-card blockquote {
+      color: #fff;
+      font-size: clamp(1.15rem, 2vw, 1.55rem);
+      line-height: 1.45;
+      margin: 0 0 24px;
+    }
+
+    .testimonial-card strong {
+      display: block;
+      color: var(--gold-2);
+      font-size: .82rem;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+
+    .testimonial-card span {
+      color: var(--muted);
+      display: block;
+      margin-top: 4px;
+    }
+
+    .testimonial-controls {
+      display: flex;
+      gap: 10px;
+      margin-top: 22px;
+    }
+
+    .testimonial-controls button {
+      width: 42px;
+      height: 42px;
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      background: #050606;
+      color: var(--gold-2);
+      cursor: pointer;
+      font-weight: 900;
+    }
+
+    .testimonial-controls button:hover,
+    .testimonial-controls button:focus-visible {
+      border-color: var(--gold);
+      outline: none;
+    }
+
+    .social-strip {
+      background: #050606;
+      border-block: 1px solid var(--line);
+      padding: 30px 0;
+    }
+
+    .social-inner {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .social-label {
+      color: var(--soft);
+      font-size: .76rem;
+      font-weight: 900;
+      letter-spacing: .18em;
+      margin-right: 8px;
+      text-transform: uppercase;
+    }
+
+    .social-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 48px;
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      background: var(--panel);
+      color: var(--muted);
+      font-size: .84rem;
+      font-weight: 900;
+      letter-spacing: .12em;
+      padding: 12px 18px;
+      text-transform: uppercase;
+      transition: border-color .18s ease, color .18s ease, transform .18s ease;
+    }
+
+    .social-link:hover,
+    .social-link:focus-visible {
+      border-color: var(--gold);
+      color: var(--gold-2);
+      transform: translateY(-2px);
+      outline: none;
+    }
+
+    .social-link .icon {
+      font-size: 1.15rem;
+      line-height: 1;
+    }
+
+    .benefit-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .benefit {
+      background: #050606;
+      border: 1px solid var(--line);
+      padding: 28px;
+      min-height: 190px;
+    }
+
+    .benefit h3 {
+      color: var(--gold-2);
+      font-size: 1.15rem;
+      margin: 0 0 12px;
+      text-transform: uppercase;
+    }
+
+    .benefit p {
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .contact {
+      background: #050606;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: .9fr 1.1fr;
+      gap: 42px;
+      align-items: start;
+    }
+
+    .contact-card {
+      border: 1px solid var(--line);
+      background: var(--panel);
+      padding: 28px;
+    }
+
+    .contact-card h3 {
+      color: var(--gold-2);
+      font-size: 1.35rem;
+      margin: 0 0 18px;
+      text-transform: uppercase;
+    }
+
+    .contact-item {
+      border-top: 1px solid rgba(255, 255, 255, .08);
+      padding: 16px 0;
+    }
+
+    .contact-item:first-of-type {
+      border-top: 0;
+    }
+
+    .contact-item b {
+      display: block;
+      color: #fff;
+      margin-bottom: 3px;
+    }
+
+    .contact-item span,
+    .contact-item a {
+      color: var(--muted);
+    }
+
+    form {
+      display: grid;
+      gap: 14px;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      background: #070908;
+      color: #fff;
+      min-height: 50px;
+      padding: 13px 14px;
+      outline: none;
+    }
+
+    textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(195, 163, 107, .15);
+    }
+
+    .form-success {
+      display: none;
+      color: var(--gold-2);
+      border: 1px solid rgba(240, 215, 152, .32);
+      background: rgba(195, 163, 107, .08);
+      padding: 14px;
+      font-weight: 700;
+    }
+
+    footer {
+      background: #010101;
+      border-top: 1px solid var(--line);
+      padding: 32px 0;
+      color: var(--soft);
+      font-size: .86rem;
+    }
+
+    .footer-grid {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .footer-grid strong {
+      color: var(--gold-2);
+    }
+
+    .float-whats {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 50;
+      width: 62px;
+      height: 62px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: var(--green);
+      color: #fff;
+      font-size: 1.5rem;
+      font-weight: 900;
+      box-shadow: 0 16px 38px rgba(0, 0, 0, .45);
+    }
+
+    .back-top {
+      position: fixed;
+      right: 18px;
+      bottom: 90px;
+      z-index: 50;
+      display: none;
+      border: 1px solid rgba(240, 215, 152, .35);
+      border-radius: 999px;
+      background: #050606;
+      color: var(--gold-2);
+      cursor: pointer;
+      font-size: .72rem;
+      font-weight: 900;
+      letter-spacing: .1em;
+      padding: 12px 14px;
+      text-transform: uppercase;
+      box-shadow: 0 16px 38px rgba(0, 0, 0, .35);
+    }
+
+    .back-top.visible {
+      display: inline-flex;
+    }
+
+    @media (max-width: 900px) {
+      .topbar {
+        position: sticky;
+        background: #000;
+        padding: 20px 0;
+      }
+
+      .topbar-inner,
+      .intro-grid,
+      .profile-grid,
+      .testimonial-shell,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .topbar-inner {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .top-row {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        margin-left: 0;
+        padding-top: 10px;
+      }
+
+      body.menu-open .nav-links {
+        display: flex;
+      }
+
+      .hero {
+        min-height: auto;
+        background:
+          linear-gradient(180deg, rgba(0, 0, 0, .72), rgba(0, 0, 0, .97)),
+          url("https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=1200&q=82") center / cover;
+      }
+
+      .hero-content {
+        padding: 74px 0 72px;
+      }
+
+      .stats,
+      .service-grid,
+      .lp-grid,
+      .benefit-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .service-card:nth-of-type(5),
+      .service-card:nth-of-type(6) {
+        grid-column: auto;
+      }
+
+      .profile-photo {
+        min-height: 420px;
+      }
+    }
+
+    @media (max-width: 620px) {
+      .topbar-inner,
+      .hero-content,
+      .wrap {
+        width: min(100% - 28px, 1120px);
+      }
+
+      .logo-text span {
+        grid-template-columns: 26px auto 26px;
+        gap: 7px;
+        letter-spacing: .22em;
+      }
+
+      h1 {
+        font-size: 2.75rem;
+      }
+
+      .whatsapp-btn {
+        width: 100%;
+        min-width: 0;
+      }
+
+      .stats,
+      .service-grid,
+      .lp-grid,
+      .benefit-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .service-card {
+        min-height: auto;
+      }
+
+      .service-detail.visible {
+        grid-template-columns: 1fr;
+      }
+
+      .section {
+        padding: 62px 0;
+      }
+
+      .footer-grid {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .social-inner {
+        align-items: stretch;
+        flex-direction: column;
+      }
+
+      .social-link {
+        justify-content: center;
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="top-row">
+        <a class="logo" href="#inicio" aria-label="RCM Advogados">
+          <span class="logo-text">
+            <strong>RCM</strong>
+            <span>Advogados</span>
+          </span>
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#inicio">Início</a>
+        <a href="#atuacao">Áreas de atuação</a>
+        <a href="#equipe">Equipe</a>
+        <a href="#depoimentos">Clientes</a>
+        <a href="#contato">Contato</a>
+      </nav>
+      <div class="phone-block">
+        <span>24h Goiânia e região</span>
+        <a href="https://wa.me/5562981243158" target="_blank" rel="noreferrer">(62) 98124-3158</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="kicker">Precisa de um</p>
+        <h1 id="hero-title">Atendimento Jurídico Estratégico Agora?</h1>
+        <p class="hero-sub">ROCHA, CARVALHO & MORAIS atua com estratégia, técnica e firmeza em demandas sensíveis, protegendo liberdade e patrimônio com absoluto rigor.</p>
+        <p class="hero-note">Atendimento emergencial 24h</p>
+        <a class="whatsapp-btn" href="https://wa.me/5562981243158?text=Olá,%20gostaria%20de%20agendar%20uma%20consulta%20estratégica%20com%20a%20RCM%20Advogados." target="_blank" rel="noreferrer">Falar com Advogado Agora</a>
+        <div class="proof" aria-label="Prova social">
+          <div>
+            <div class="google"><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></div>
+            <div class="stars">★★★★★</div>
+          </div>
+          <div>
+            <strong>+500 causas atendidas.</strong><br>
+            +1000 clientes satisfeitos.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats reveal" aria-label="Números do escritório">
+      <div class="stat">
+        <div><strong data-count="500">+0</strong><span>Causas atendidas</span></div>
+      </div>
+      <div class="stat">
+        <div><strong data-count="1000">+0</strong><span>Clientes satisfeitos</span></div>
+      </div>
+      <div class="stat">
+        <div><strong data-count="10">+0</strong><span>Anos de experiência</span></div>
+      </div>
+      <div class="stat">
+        <div><strong data-count="5">0</strong><span>Estados de atuação</span></div>
+      </div>
+    </section>
+
+    <section class="section intro reveal">
+      <div class="wrap intro-grid">
+        <div class="intro-badge">
+          <strong>ROCHA,<br>CARVALHO<br>& MORAIS</strong>
+          <span>Boutique jurídica</span>
+        </div>
+        <div class="intro-text">
+          <h2>Excelência jurídica para momentos decisivos.</h2>
+          <p>Uma boutique jurídica estruturada para o enfrentamento de demandas sensíveis, unindo rigor técnico, estratégia interdisciplinar e extrema discrição.</p>
+          <p>Não atuamos com fórmulas genéricas. Cada caso é analisado com atenção meticulosa para construir soluções jurídicas de alta precisão.</p>
+          <a class="whatsapp-btn" href="https://wa.me/5562981243158?text=Olá,%20gostaria%20de%20falar%20com%20um%20especialista%20da%20RCM." target="_blank" rel="noreferrer">Iniciar atendimento via WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services reveal" id="atuacao">
+      <div class="wrap">
+        <h2 class="section-title">Áreas de atuação</h2>
+        <p class="section-lede">Especialização profunda nas esferas mais críticas para a preservação de direitos fundamentais, proteção patrimonial e garantias do consumidor.</p>
+
+        <div class="service-grid">
+          <article class="service-card active" tabindex="0" data-title="Direito Criminal Estratégico" data-detail="Defesa técnica e estratégica em investigações, ações penais e litígios complexos, com foco na preservação da liberdade e reputação.">
+            <img src="https://images.pexels.com/photos/10466266/pexels-photo-10466266.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Luzes de viatura policial em ocorrência criminal">
+            <h3>Direito Criminal Estratégico</h3>
+            <ul>
+              <li>Investigações e ações penais</li>
+              <li>Prisões e buscas emergenciais</li>
+              <li>Defesa da liberdade e reputação</li>
+            </ul>
+          </article>
+          <article class="service-card" tabindex="0" data-title="Assistência Emergencial 24 Horas" data-detail="Atuação imediata em situações críticas como flagrantes, audiência de custódia, investigações repentinas e buscas e apreensões.">
+            <img src="https://images.unsplash.com/photo-1593115057322-e94b77572f20?auto=format&fit=crop&w=700&q=80" alt="Mãos algemadas em atendimento emergencial">
+            <h3>Assistência emergencial 24 horas</h3>
+            <ul>
+              <li>Prisões em flagrante</li>
+              <li>Audiência de custódia</li>
+              <li>Intervenção defensiva imediata</li>
+            </ul>
+          </article>
+          <article class="service-card" tabindex="0" data-title="Direito do Consumidor" data-detail="Atuação incisiva perante abusos, fraudes, negativas indevidas e danos morais ou materiais.">
+            <img src="https://images.unsplash.com/photo-1556745757-8d76bdb6984b?auto=format&fit=crop&w=700&q=80" alt="Consumidor em atendimento sobre compra e direitos">
+            <h3>Direito do Consumidor</h3>
+            <ul>
+              <li>Abusos e fraudes</li>
+              <li>Negativas indevidas</li>
+              <li>Danos morais e materiais</li>
+            </ul>
+          </article>
+          <article class="service-card" tabindex="0" data-title="Direito Securitário" data-detail="Defesa dos interesses do segurado em seguros de vida, automotivos, prestamistas e habitacionais.">
+            <img src="https://images.pexels.com/photos/9846170/pexels-photo-9846170.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Chave de carro representando seguro automotivo">
+            <h3>Direito Securitário</h3>
+            <ul>
+              <li>Seguros de vida e automotivos</li>
+              <li>Prestamista e habitacional</li>
+              <li>Indenizações de alta monta</li>
+            </ul>
+          </article>
+          <article class="service-card" tabindex="0" data-title="Leilões Judiciais" data-detail="Assessoria em leilões judiciais e extrajudiciais, com análise prévia de riscos, ônus, ocupação e desembaraço patrimonial.">
+            <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=700&q=80" alt="Martelo de juiz representando leilão judicial">
+            <h3>Leilões judiciais</h3>
+            <ul>
+              <li>Análise prévia de risco</li>
+              <li>Leilões judiciais e extrajudiciais</li>
+              <li>Desembaraço patrimonial</li>
+            </ul>
+          </article>
+          <article class="service-card" tabindex="0" data-title="Consultoria Estratégica" data-detail="Análise de viabilidade jurídica, elaboração de documentos, pareceres, acompanhamento processual e suporte técnico.">
+            <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=700&q=80" alt="Consultoria estratégica em reunião jurídica">
+            <h3>Consultoria estratégica</h3>
+            <ul>
+              <li>Viabilidade jurídica</li>
+              <li>Documentos e pareceres</li>
+              <li>Acompanhamento processual</li>
+            </ul>
+          </article>
+          <div class="service-detail visible" id="service-detail" aria-live="polite">
+            <div>
+              <h3>Direito Criminal Estratégico</h3>
+              <p>Defesa técnica e estratégica em investigações, ações penais e litígios complexos, com foco na preservação da liberdade e reputação.</p>
+            </div>
+            <a href="https://wa.me/5562981243158?text=Olá,%20gostaria%20de%20falar%20sobre%20Direito%20Criminal%20Estratégico." target="_blank" rel="noreferrer">Falar agora</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band reveal">
+      <div class="wrap">
+        <h2>Fale agora com um especialista</h2>
+        <a class="whatsapp-btn" href="https://wa.me/5562981243158?text=Olá,%20gostaria%20de%20atendimento%20jurídico%20prioritário." target="_blank" rel="noreferrer">Atendimento via WhatsApp agora</a>
+      </div>
+    </section>
+
+    <section class="section profile reveal" id="equipe">
+      <div class="wrap profile-grid">
+        <div class="profile-photo" aria-label="Advocacia RCM"></div>
+        <div class="profile-copy">
+          <h2>Equipe estratégica RCM Advogados</h2>
+          <span class="subhead">Atuação técnica, analítica e discreta em Goiânia e em todo o Brasil.</span>
+          <p>Profissionais moldados na alta complexidade, dedicados a construir soluções jurídicas de excelência com atendimento individualizado e compromisso com a efetiva proteção de direitos.</p>
+          <div class="team-list">
+            <div class="team-person">
+              <strong>Gutemberg Henrique de Oliveira Neto</strong>
+              <span>OAB/GO 77.471</span>
+            </div>
+            <div class="team-person">
+              <strong>Dra. Lucilene Morais Silva</strong>
+              <span>OAB/GO 78.571</span>
+            </div>
+            <div class="team-person">
+              <strong>Dra. Kely Carvalho Silva</strong>
+              <span>OAB/GO 77.545</span>
+            </div>
+          </div>
+          <a class="whatsapp-btn" href="https://wa.me/5562981243158?text=Olá,%20gostaria%20de%20falar%20com%20a%20equipe%20RCM." target="_blank" rel="noreferrer">Falar com a equipe agora</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="social-strip reveal" aria-label="Redes e perfis jurídicos">
+      <div class="wrap social-inner">
+        <span class="social-label">Siga-nos em:</span>
+        <a class="social-link" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">
+          <span class="icon" aria-hidden="true">🔗</span>
+          LinkedIn
+        </a>
+        <a class="social-link" href="https://www.jusbrasil.com.br/" target="_blank" rel="noreferrer">
+          <span class="icon" aria-hidden="true">⚖️</span>
+          Jusbrasil
+        </a>
+      </div>
+    </section>
+
+    <section class="section lp-links reveal" id="landing-pages">
+      <div class="wrap">
+        <h2 class="section-title">Atendimento por demanda</h2>
+        <p class="section-lede">Páginas rápidas para quem precisa de orientação imediata em situações específicas.</p>
+        <div class="lp-grid">
+          <a class="lp-card" href="lp1_preso_flagrante.html">
+            <small>Urgência criminal</small>
+            <h3>Preso em flagrante?</h3>
+            <p>Atendimento emergencial 24h para delegacia, audiência de custódia e pedido de liberdade.</p>
+            <span>Acessar página</span>
+          </a>
+          <a class="lp-card" href="lp2_trafico_drogas.html">
+            <small>Defesa especializada</small>
+            <h3>Acusação de tráfico</h3>
+            <p>Análise estratégica para flagrante, inquérito, ação penal, desclassificação e recursos.</p>
+            <span>Acessar página</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials reveal" id="depoimentos">
+      <div class="wrap testimonial-shell">
+        <div>
+          <h2 class="section-title">O que dizem nossos clientes</h2>
+          <p class="section-lede">A discrição nos impede de revelar nomes em casos sensíveis, mas os resultados e a satisfação de quem confia em nós falam por si.</p>
+          <div class="testimonial-controls" aria-label="Controles dos depoimentos">
+            <button type="button" id="testimonial-prev" aria-label="Depoimento anterior">‹</button>
+            <button type="button" id="testimonial-next" aria-label="Próximo depoimento">›</button>
+          </div>
+        </div>
+        <article class="testimonial-card" aria-live="polite">
+          <blockquote id="testimonial-text">"O escritório atuou de forma irretocável em um momento de extrema tensão para minha empresa. A rápida intervenção e a clareza nas estratégias foram determinantes para o desfecho positivo."</blockquote>
+          <strong id="testimonial-author">Empresário setor logístico</strong>
+          <span id="testimonial-area">Direito Criminal Empresarial</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section benefits reveal">
+      <div class="wrap">
+        <h2 class="section-title">Nossos pilares</h2>
+        <div class="benefit-grid">
+          <article class="benefit">
+            <h3>Atendimento personalizado</h3>
+            <p>Repudiamos o modelo de advocacia em massa. A vocação do escritório é artesanal, voltada para casos de alta complexidade.</p>
+          </article>
+          <article class="benefit">
+            <h3>Estratégia focada em resultados</h3>
+            <p>Cada caso é analisado de múltiplos ângulos para buscar a maior probabilidade de êxito para nossos clientes.</p>
+          </article>
+          <article class="benefit">
+            <h3>Sigilo absoluto</h3>
+            <p>A ética e a blindagem das informações são a base da relação do escritório com cada cliente.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contato">
+      <div class="wrap contact-grid">
+        <div>
+          <h2 class="section-title">Consultoria e atendimento</h2>
+          <p class="section-lede">Em necessidades críticas como prisões, investigações repentinas ou buscas e apreensões, acione o plantão para intervenção defensiva imediata.</p>
+          <a class="whatsapp-btn" href="https://wa.me/5562981243158" target="_blank" rel="noreferrer">(62) 98124-3158</a>
+        </div>
+        <div class="contact-card">
+          <h3>Envie seu caso para análise reservada</h3>
+          <div class="contact-item">
+            <b>Plantão</b>
+            <a href="https://wa.me/5562981243158" target="_blank" rel="noreferrer">(62) 98124-3158</a>
+          </div>
+          <div class="contact-item">
+            <b>E-mail oficial</b>
+            <a href="mailto:contato@rcmjuridico.com.br">contato@rcmjuridico.com.br</a>
+          </div>
+          <div class="contact-item">
+            <b>Sede física</b>
+            <span>Av. C1, Qd 8, Lt 8, Jardim América, Goiânia - GO</span>
+          </div>
+          <form id="contact-form">
+            <input name="nome" type="text" placeholder="Nome completo" required>
+            <input name="email" type="email" placeholder="E-mail">
+            <input name="telefone" type="tel" placeholder="Telefone / WhatsApp" required>
+            <select name="area">
+              <option>Direito Criminal Estratégico</option>
+              <option>Direito Securitário</option>
+              <option>Leilões Judiciais e Extrajudiciais</option>
+              <option>Direito do Consumidor</option>
+              <option>Outras áreas / consultoria</option>
+            </select>
+            <textarea name="mensagem" placeholder="Síntese do cenário" required></textarea>
+            <button class="whatsapp-btn" type="submit">Solicitar contato especializado</button>
+            <div class="form-success" id="form-success">Mensagem registrada com sigilo. A equipe retornará pelo contato informado.</div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-grid">
+      <div><strong>RCM Advogados</strong><br>ROCHA, CARVALHO & MORAIS</div>
+      <div>© 2026. Todos os direitos reservados.</div>
+      <div>Atendimento nacional · Goiânia - GO</div>
+    </div>
+  </footer>
+
+  <button class="back-top" type="button" id="back-top">Voltar ao topo ↑</button>
+  <a class="float-whats" href="https://wa.me/5562981243158" target="_blank" rel="noreferrer" aria-label="Falar no WhatsApp">☎</a>
+
+  <script>
+    const menuToggle = document.querySelector(".menu-toggle");
+    const navLinks = document.querySelectorAll(".nav-links a");
+    const backTop = document.getElementById("back-top");
+    const counters = document.querySelectorAll("[data-count]");
+    const revealItems = document.querySelectorAll(".reveal");
+    const sections = document.querySelectorAll("main section[id]");
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = document.body.classList.toggle("menu-open");
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+    });
+
+    navLinks.forEach((link) => {
+      link.addEventListener("click", () => {
+        document.body.classList.remove("menu-open");
+        menuToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    backTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+
+    function animateCounter(counter) {
+      if (counter.dataset.done) return;
+      counter.dataset.done = "true";
+      const target = Number(counter.dataset.count);
+      const prefix = target === 5 ? "" : "+";
+      const duration = 900;
+      const start = performance.now();
+
+      function step(now) {
+        const progress = Math.min((now - start) / duration, 1);
+        const value = Math.floor(target * progress);
+        counter.textContent = prefix + value;
+        if (progress < 1) requestAnimationFrame(step);
+        else counter.textContent = prefix + target;
+      }
+
+      requestAnimationFrame(step);
+    }
+
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add("visible");
+        entry.target.querySelectorAll("[data-count]").forEach(animateCounter);
+      });
+    }, { threshold: .18 });
+
+    revealItems.forEach((item) => revealObserver.observe(item));
+
+    window.addEventListener("scroll", () => {
+      backTop.classList.toggle("visible", window.scrollY > 520);
+      let currentId = "inicio";
+      sections.forEach((section) => {
+        if (section.getBoundingClientRect().top < 180) currentId = section.id;
+      });
+      navLinks.forEach((link) => {
+        link.classList.toggle("active", link.getAttribute("href") === "#" + currentId);
+      });
+    });
+
+    const testimonials = [
+      {
+        text: "\"O escritório atuou de forma irretocável em um momento de extrema tensão para minha empresa. A rápida intervenção e a clareza nas estratégias foram determinantes para o desfecho positivo.\"",
+        author: "Empresário setor logístico",
+        area: "Direito Criminal Empresarial"
+      },
+      {
+        text: "\"Após uma negativa injusta da seguradora em um momento delicado, a Dra. Lucilene foi incansável. Recuperamos a indenização com profissionalismo e agilidade.\"",
+        author: "Cliente PF",
+        area: "Direito Securitário"
+      },
+      {
+        text: "\"Nossa arrematação em leilão só foi possível pela análise prévia de risco e desembaraço ágil feito pela equipe. Uma assessoria patrimonial robusta e de alta confiança.\"",
+        author: "Investidor imobiliário",
+        area: "Leilões Judiciais"
+      }
+    ];
+
+    let testimonialIndex = 0;
+    const testimonialText = document.getElementById("testimonial-text");
+    const testimonialAuthor = document.getElementById("testimonial-author");
+    const testimonialArea = document.getElementById("testimonial-area");
+
+    function renderTestimonial(index) {
+      testimonialIndex = (index + testimonials.length) % testimonials.length;
+      const item = testimonials[testimonialIndex];
+      testimonialText.textContent = item.text;
+      testimonialAuthor.textContent = item.author;
+      testimonialArea.textContent = item.area;
+    }
+
+    document.getElementById("testimonial-prev").addEventListener("click", () => renderTestimonial(testimonialIndex - 1));
+    document.getElementById("testimonial-next").addEventListener("click", () => renderTestimonial(testimonialIndex + 1));
+    setInterval(() => renderTestimonial(testimonialIndex + 1), 7000);
+
+    const serviceCards = document.querySelectorAll(".service-card");
+    const serviceDetail = document.getElementById("service-detail");
+
+    function setActiveService(card) {
+      serviceCards.forEach((item) => item.classList.remove("active"));
+      card.classList.add("active");
+      const title = card.dataset.title;
+      const detail = card.dataset.detail;
+      serviceDetail.querySelector("h3").textContent = title;
+      serviceDetail.querySelector("p").textContent = detail;
+      serviceDetail.querySelector("a").href = "https://wa.me/5562981243158?text=" + encodeURIComponent("Olá, gostaria de falar sobre " + title + ".");
+    }
+
+    serviceCards.forEach((card) => {
+      card.addEventListener("click", () => setActiveService(card));
+      card.addEventListener("keydown", (event) => {
+        if (event.key === "Enter" || event.key === " ") {
+          event.preventDefault();
+          setActiveService(card);
+        }
+      });
+    });
+
+    document.getElementById("contact-form").addEventListener("submit", function (event) {
+      event.preventDefault();
+      document.getElementById("form-success").style.display = "block";
+      event.currentTarget.reset();
+    });
+  </script>
+</body>
+</html>
